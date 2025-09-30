@@ -1,0 +1,134 @@
+# Case study   
+
+## EHR Healthcare  
+- Electronic health record software
+- Solution Concept
+   - Scalability for growing business
+   - Disaster recovery plan (regions)
+   - Continous deployment (CI/CD, Agile)
+- Current Technology
+   - Multiple colocation facilities
+   - Containerized Web applications running in Kubernetes
+   - MySQL, MS SQL, Redis and MongoDB
+   - Legacy file and API-based integrations on premises
+   - Microsoft Active Directory
+- Business requirements
+   - 99.9% availability
+   - Observability and response
+   - Insights into healthace trends
+   - Reduce latency to all customers
+   - Regulatory compliance
+   - Decrease infrastructure admin costs
+- Technical requirements
+  - Maintain legacy interface to insurance providers
+  - Consistent containerized application management
+  - Secure high performance connection between on premises and Google Cloud
+  - Consistent logging and monitoring
+  - Scale and provision new environments
+  - Create interfaces to ingest data
+- Executive Statements
+  - Overhead of managing different systems
+  - Outages due to misconfigured systems
+  - Inadequate capacity during spikes
+  - Incosistent monitoring
+
+## Helicopter Racing League  
+- Global sports league
+- Solutions Concept
+  - Expand use of managed ML and AI
+  - Keep processing close to users
+- Current Technology
+  - Cloud first company
+  - Video encoded and transcoded in cloud
+  - Truck mounted mobile data centers
+  - Race prediciton service in cloud
+  - Existing content in object storage
+  - Video encoding and transcoding done in VMs
+  - Race predictions done using Tensorflow running on VMs
+- Business requirements
+  - Expand predictive capabilities
+  - Reduce latnecy for viewers
+  - Expose predictive models to partners
+  - Inrease predictive capabilities before and during races
+  - Measure fan engagement with new predictions
+  - Enhance global availability
+  - Increase number of current viewer
+- Technical requirements
+  - Maintain or increase prediction throouhput and accuracy
+  - Reduce viewer latency
+  - Increase transcoding performance
+  - Create real-time analytics of viewer consumption patterns
+  - Create a data mart to enable processing of large volumes of race data
+- Executive Statements
+  - Global reach
+  - Enhanced video streams with predicions
+  - Real time predicitons
+  - Process season long results
+
+## Mountkirk Games  
+- Online, session-based multiplayer games
+- Expanding to a retro-style first-person shooter
+- Hundreds of geographically dispersed players
+- Realtime leader board
+- Solution concept
+   - Deploy to Google Kubernetes Engine
+   - Globally load balanced
+   - Multi-region Cloud Spanner
+- Current Technology
+   - Recently migrated to Google Cloud
+   - Lift and shift migration for 5 games
+   - Each game in a different project
+   - Separate env for dev/prod
+- Business requirements
+   - Support multiple gaming platforms and multiple regions
+   - Suport rapid iteration of game features
+   - Minimize latency
+   - Optimize for dynamic scaling
+   - Use managed services and pooled resources
+   - Minizmize costs
+- Technical requirements
+   - Scale based on game activity
+   - Publish scoring data on a near real-time global leaderboard
+   - Store game activity logs for future analysis
+   - Use GPU processing
+   - Support migration of legacy games to this new platform
+- Executive Statements
+   - Previous use of GCP a success
+   - Build new games using cloud native principles
+   - Latency is a top priority
+   - Cost management is a concern
+   - Advanced analytics capabilities  
+  
+## Terram Earth  
+- Mining and agricultural heavy equipment
+- 500 dealers in 100 countriess
+- Solution Concept
+   - 2 milion vehicles
+   - 20% yearly growth
+   - Small amount of data transmitted in realtime
+   - Other data batch loaded
+   - 200-500 MB bata per vehicle/day
+- Current Technology
+   - Data aggregation and analysis in GCP
+   - 2 private data centers, multiple network interconnect to GCP
+   - Web frontend for dealers runs in GCP
+   - Access to stock management and analytics
+- Business requirements
+   - Predict and detect vehical malfunction
+   - Decrease cloud operational overhead
+   - Increase speed and reliability of development
+   - Allow for remote developers to be productive
+   - Scalable platform for developers to create custom API services
+- Technical requirements
+   - HTTP API access to their legacy data
+   - Modernize all CI/CD
+   - Allow developers to run experiments
+   - Create a self-service portal to internal and partner access
+   - Use cloud-native solutions for keys ad secrets management and optimize for identity based access
+- Executive Statements
+   - Best-in-class online fleet management services
+   - Improve operations of dealerships
+   - Create partner ecosystem
+   - Increase autonomous operation capavilities of vehicles
+  
+
